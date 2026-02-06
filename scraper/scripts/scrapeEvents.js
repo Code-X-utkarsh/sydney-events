@@ -41,9 +41,14 @@ const scrapeEventbrite = async () => {
     await mongoose.connect(process.env.MONGO_URI);
 
     const browser = await puppeteer.launch({
-        headless: false, // Set to true for production automation
-        executablePath: 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
-        args: ['--no-sandbox', '--disable-setuid-sandbox']
+        headless: true, // Must be TRUE for servers
+        // Remove 'executablePath' so Puppeteer uses the installed Chromium
+        args: [
+            '--no-sandbox',
+            '--disable-setuid-sandbox',
+            '--disable-dev-shm-usage', // Helps prevent crashes in Docker/Render
+            '--single-process' // Saves memory
+        ]
     });
 
     const page = await browser.newPage();
