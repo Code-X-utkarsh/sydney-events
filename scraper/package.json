@@ -1,6 +1,7 @@
 {
   "name": "sydney-event-scraper-worker",
   "version": "1.0.0",
+  "type": "module",
   "description": "Scraper worker for Sydney Events",
   "main": "index.js",
   "scripts": {
