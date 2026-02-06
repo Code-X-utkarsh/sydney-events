@@ -1,0 +1,27 @@
+# --- Dependencies ---
+node_modules/
+*/node_modules/
+**/node_modules/
+
+# --- Environment Variables (Keep these secret!) ---
+.env
+.env.local
+.env.*
+*/.env
+**/src/config/firebase.js  # Optional: if you hardcoded keys here
+
+# --- Build Outputs ---
+dist/
+build/
+out/
+
+# --- IDE & System Files ---
+.idea/
+.vscode/
+.DS_Store
+*.iml
+
+# --- Logs ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

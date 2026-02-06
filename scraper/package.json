@@ -1,0 +1,17 @@
+{
+  "name": "sydney-event-scraper-worker",
+  "version": "1.0.0",
+  "description": "Scraper worker for Sydney Events",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mongoose": "^9.1.6",
+    "puppeteer": "^24.36.1"
+  }
+}
